@@ -1,0 +1,17 @@
+cd到你想存档的目录
+git init   ##初始化创建.git隐藏文件，git才能认出来
+
+git status ##查看文件状态
+
+git add . ##添加所有文件到暂存区
+
+git commit -m "你想说的注释"##提交
+
+
+其他操作：
+git config --global user.email "you@example.com"
+git config --global user.name "Your Name"##确认身份
+git branch -m main         #重命名分支为main
+git log ## 查看日志
+
+  
